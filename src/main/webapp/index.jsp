@@ -7,6 +7,10 @@
         <title>Livraria Virtual</title>
     </head>
     <body>
-        <a href="livros">CRUD Livros</a>
+        <h1>Livraria Virtual</h1>
+        <ul>
+            <li><a href="livros">CRUD Livros</a></li>
+            <li><a href="editoras">CRUD Editoras</a></li>
+        </ul>
     </body>
 </html>
